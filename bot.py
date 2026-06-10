@@ -5,7 +5,7 @@ import telebot
 from telebot import types
 from PIL import Image
 
-BOT_TOKEN = "8960641191:AAHQt8cMpyWp9-2uG5S-p15enELOhKovVHY"
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # User data store karne ke liye dictionary
